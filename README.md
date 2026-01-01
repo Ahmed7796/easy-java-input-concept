@@ -6,12 +6,15 @@ The main concept of Java is Object Oriented Development, allowing you to structu
 The concept here is basically creating a customized Java class that has methods for reading input of each datatype, whether it's an integer, a floating decimal point value, or even a String.
 All that is required of you is to understand how Java Scanners parse certain datatypes.
 
+## Sample Output (On NetBeans CLI)
+<img width="1604" height="478" alt="noname" src="https://github.com/user-attachments/assets/2ae51aa3-375d-4d71-8201-652a8b9e36d0" />
+
 ## Java Scanners
 The Java Scanner is a utility that breaks down input into "tokens" (like words or numbers) using a delimiter, usually whitespace. It translates raw text from the console into usable data types through methods like nextInt() or nextLine().
 While powerful, it often requires repetitive setup and manual error handling, which is why creating a helper class to wrap its functionality is such a common and useful project.
 
 ## The Easy-Input Concept
-The concept is pretty simple. The class Input.java (In this repository it's located in "src\BMI_tool\") has a static final scanner initialized, and it's used to handle all the scanners in the other methods.
+The concept is pretty simple. The class Input.java (In this repository it's located in "src\BMI_tool\") has a static final scanner initialized which prevents creation of multiple objects in the memory. And it's used to handle all the scanners in the other methods.
 The sample methods include:
 - Integer reader (positive/non-zero).
 - String reader.
@@ -42,8 +45,11 @@ You can also implement your own conditions in case your project revolves around 
 ## Usage
 <img width="3680" height="3748" alt="Main java" src="https://github.com/user-attachments/assets/affcfdb4-875e-40fb-bee0-705ce8753ece" />
 
-## Sample Output (On NetBeans CLI)
-<img width="1604" height="478" alt="noname" src="https://github.com/user-attachments/assets/2ae51aa3-375d-4d71-8201-652a8b9e36d0" />
+### Usage in your own project
+1. Copy the Input.java class in "src\BMI_tool\" into your own project.
+2. Make the call in your main method by writing:
+> VarType VarName = Input.readVarType("Your_Prompt_Here");
+
 
 
 
